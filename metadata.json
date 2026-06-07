@@ -1,0 +1,6 @@
+{
+  "name": "ระบบ ERP เชื่อมต่อฐานข้อมูล Supabase + Google Sheets",
+  "description": "ระบบ ERP ภาษาไทยครบวงจรที่มาพร้อมการจัดการขาย การผลิต คลังสินค้า จัดซื้อ บัญชีแยกประเภท และหน้าควบคุมการเชื่อมต่อ Supabase & Google Sheets API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
